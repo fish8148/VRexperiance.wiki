@@ -27,6 +27,7 @@ Default template for 3rd person games in Unreal Engine.
 
 ## Variant Manager
 ![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250407123353.png)
+
 The Variant Manager is a specialized UI panel in the Unreal Editor that you can use to set up multiple different configurations of the Actors in your Level. Each of these configurations is referred to as a Variant. The Variant Manager helps you to:
 - Set up these Variants
 - Organize the Variants into categories called Variant Sets.
@@ -40,6 +41,7 @@ The Variant Manager is a specialized UI panel in the Unreal Editor that you can 
 
 ## UMG UI Designer
 ![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250407123501.png)
+
 Unreal Motion Graphics UI Designer (UMG) is a visual UI authoring tool which can be used to create UI elements such as in-game HUDs, menus or other interface related graphics you wish to present to your users. At the core of UMG are Widgets, which are a series of pre-made functions that can be used to construct your interface (things like buttons, checkboxes, sliders, progress bars, etc.). These Widgets are edited in a specialized Widget Blueprint, which uses two tabs for construction: the Designer tab allows for the visual layout of the interface and basic functions while the Graph tab provides the functionality behind the Widgets used.
 
 [Official Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer?application_version=4.27)
@@ -49,6 +51,7 @@ Unreal Motion Graphics UI Designer (UMG) is a visual UI authoring tool which can
 
 ## Open XR
 ![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250407123825.jpg)
+
 OpenXR is a royalty-free, open standard that provides high-performance access to XR platforms and devices. With OpenXR, you can create an immersive experience in Unreal Engine that can run on any system that supports the OpenXR APIs. The OpenXR plugin in Unreal Engine supports extension plugins so you can add functionality to OpenXR without relying on engine releases.
 
 [Official Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/openxr?application_version=4.27)
