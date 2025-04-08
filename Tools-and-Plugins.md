@@ -57,6 +57,7 @@ OpenXR is a royalty-free, open standard that provides high-performance access to
 
 ## Meta Horizon
 ![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250407124319.jpg)
+
 Developing for Meta's VR products, like the Quest 3s, requires a plugin on top of OpenXR, and other developer tools/softwares. This plugin allows Unreal to control features custom to Meta Horizon's platform, including hand tracking, locomotion, cameras, notifications and [more](https://developers.meta.com/horizon/downloads/unreal). 
 
 <br>
