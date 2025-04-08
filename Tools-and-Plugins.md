@@ -1,9 +1,7 @@
 
 ---
 ## VR Template
-![[wiki-files/Pasted image 20250407122952.png]]
-
-!["hello"](wiki-files/Pasted image 20250407122952.png)
+![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250407122952.png)
 
 
 Default template for VR games from Unreal Engine. Relevant assets include:
