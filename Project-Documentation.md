@@ -1,4 +1,4 @@
-Welcome to the VRexperiance wiki!
+Welcome to the VRexperiance documentation!
 
 
 ## Table of Contents
