@@ -1,9 +1,8 @@
 ## Content  
 1. [VR Menu](https://github.com/fish8148/VRexperiance/wiki/Blueprints#vr-menu---in-game-menu-for-vr-game-modes)
-2. [Dynamic Panel]()
-3. [Media Player]()
-4. [Subtitles]()
-5. [Player & Interactions] ()
+2. [Dynamic Panel](https://github.com/fish8148/VRexperiance/wiki/Blueprints#dynamic-panel----panel-that-can-display-slides-of-content)
+3. [Media Player](https://github.com/fish8148/VRexperiance/wiki/Blueprints#media-player---blueprints-that-enable-video--audio-playback)
+4. [Player & Interactions](https://github.com/fish8148/VRexperiance/wiki/Blueprints#player--interactions---the-blueprints-that-enable-player-controls-and-interactions)
 
 ## VR Menu - *In game menu for VR game modes*
 
