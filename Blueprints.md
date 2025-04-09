@@ -78,10 +78,9 @@ Overlays on top of the VRPawn, and acts as a user hud. This project uses this bp
 [Attaching Items to the Head-Mounted Display](https://dev.epicgames.com/documentation/en-us/unreal-engine/attaching-items-to-the-hmd-in-unreal-engine)
 
 #### Grab Component
-Allows a user to interact with and manipulate virtual objects by simulating the act of grabbing and moving them. Achieved by attaching the component to the object.
+Allows a user to interact with and manipulate virtual objects by simulating the act of grabbing and moving them. Achieved by attaching the component to the object. There are 2 main types of grabs: fixed and snappable.
 
-![[Pasted image 20250408103017.png]]
-There are 2 main types of grabs: fixed and snappable. Code was added to make snappable objects grabbable from a distance.
+![](https://github.com/fish8148/VRexperiance/blob/main/wiki-files/Pasted%20image%2020250408103017.png)  
 
 #### Variable: Grab distance variable
 Allows for snappable objects to be grabbed from a Distance. Only enabled for snappable grab components. Grab Distance variable (measured in Unreal Units) allows you to change the grab distance of objects, and is located in the VR pawn BP.
