@@ -11,8 +11,8 @@
 #### Widget menu  
 UMG GUI widget for the in game menu. Is called up when menu button is selected in VR. Used the 'WidgetMenu' Blueprint from VRTemplate as a base. Built out features on menu, including:
 - Sliders for room brightness, light temperature, and media volume
-- Media controls for [[Media Player]]
-- Change materials function using [[Variant Manager]]
+- Media controls for Media Player
+- Change materials function using Variant Manager
 
 #### Menu  
 Blueprint Class that is included in the VR default template. Contains logic for opening the menu, load animation, and input controls.
